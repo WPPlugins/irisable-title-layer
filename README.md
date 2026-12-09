@@ -1,19 +1,14 @@
 # Irisable Title Layer
 
-Formerly **WP Title Layer**. Version **1.0.1** was submitted to WordPress.org on
-November 11, 2026 as `irisable-title-layer`. First-round review feedback arrived
-on November 15, with follow-ups on November 19 and 21. **1.0.4 is the current
-review-response candidate**, not an approved directory release. See the
-[submission audit](docs/wordpress-org-submission.md) and the
-[group-permission review record](docs/wordpress-org-review-2026-11-21.md).
+Formerly **WP Title Layer**. Version **1.0.4** is the first release on
+[WordPress.org](https://wordpress.org/plugins/irisable-title-layer/) and is also
+available on [GitHub Releases](https://github.com/irisable/irisable-title-layer/releases/tag/v1.0.4).
+See the [release record](docs/wordpress-org-submission.md).
+Source lives at [irisable/irisable-title-layer](https://github.com/irisable/irisable-title-layer).
+The previous GitHub address redirects. Existing data fields, REST endpoints and
+stored block names remain backward compatible.
 
-The GitHub repository remains `irisable/wp-title-layer` during review. Existing
-data fields, REST endpoints and stored block names remain backward compatible.
-Published stable release: **1.0.0**. This promotes the production-tested release
-candidates, including the Kadence 1.6.0 compatibility fix, without a new data
-migration. Historical RC checklists below remain the detailed feature records.
-
-[![CI](https://github.com/irisable/wp-title-layer/actions/workflows/ci.yml/badge.svg)](https://github.com/irisable/wp-title-layer/actions/workflows/ci.yml)
+[![CI](https://github.com/irisable/irisable-title-layer/actions/workflows/ci.yml/badge.svg)](https://github.com/irisable/irisable-title-layer/actions/workflows/ci.yml)
 [![License: GPL-2.0-or-later](https://img.shields.io/badge/License-GPL--2.0--or--later-blue.svg)](LICENSE)
 
 Irisable Title Layer keeps the native WordPress `post_title` as the canonical primary
@@ -73,10 +68,10 @@ cannot certify unrelated fields owned by themes or other plugins.
 
 ## Install and start
 
-1. Install the ZIP or copy its plugin directory to `/wp-content/plugins/`.
-   The 1.0.1 directory package uses `irisable-title-layer`; deactivate the old
-   `wp-title-layer` copy before activating it. Existing data and settings are
-   retained. The historical 1.0.0 package still uses its original directory.
+1. Install [Irisable Title Layer from WordPress.org](https://wordpress.org/plugins/irisable-title-layer/)
+   or upload the installable ZIP from GitHub Releases. If upgrading a legacy
+   `wp-title-layer` installation, deactivate the old copy before activating the
+   new `irisable-title-layer` copy. Existing data and settings are retained.
 2. Activate Irisable Title Layer.
 3. If the site used Secondary Title or an ACF field named `subtitle`, open
    **Tools → Title Layer Migration** and run the read-only scan first.
@@ -91,11 +86,11 @@ cannot certify unrelated fields owned by themes or other plugins.
    **Settings → Irisable Title Layer**. When the detected theme supports it, select
    **Replace the theme post title** so the layer occupies the original title
    slot instead of the article body.
-7. Test one ordinary article and one Series article. Block themes and the
-   verified official Kadence 1.5.x and 1.6.0 title templates have title-slot
-   integrations. A Kadence child theme that overrides those title templates,
-   and other classic themes, retain their title and use manual block/theme-API
-   placement.
+7. Test one ordinary article and one Series article. Block themes and stable
+   Kadence 1.5.x and 1.6.x releases have title-slot integrations. Kadence must
+   retain both verified title templates and their heading/hook order, including
+   on 1.6.x hotfixes such as 1.6.0.1. Unverified templates and child-theme
+   overrides retain the theme title and use manual block/theme-API placement.
 8. Enable Reader features separately if desired. They remain off by default.
 9. Open **Irisable Title Layer → Landing & Channels** for one Series at a time before
    changing canonical, robots, sitemap, or duplicate Category entry points.
